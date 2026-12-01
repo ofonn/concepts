@@ -61,3 +61,58 @@ Templates: `tiny-toes-admissions` + `st-ives-patient-portal` (tiny-toes), `patab
 
 - All image `src` values checked against each folder's `img/` listing: no missing files.
 - Titles, ribbons and "Proposed next step" widgets present on all 5; JS widgets exercised headlessly (chip/slot, enquiry, check-in, ticket, city filter).
+
+## Batch 3: Done in this branch (`redesign/muse-remaining-sites`, from `origin/redesign/batch-2-from-muse` @ `299c345`)
+
+All 20 remaining sites below. Protected templates and Batch 1 + 2 rebuilds untouched (verified with `git diff`). Every page keeps its brand's real facts, contacts and local `img/` photos, carries one working vanilla-JS "Proposed next step" widget with sample data labelled, and uses a distinct type/colour voice (no shared skeleton).
+
+### A. Fresh bespoke rebuilds (template fatigue)
+
+| Site | New direction | Proposed widget | Type / colour voice |
+|---|---|---|---|
+| `crown-flour-mill` | Mill dispatch board: mono ledger (9 plants / 1981 / Olam Agri), flour spec rows by code (MG, BW, DB). | Dispatch board: flour chips + plant select + bag stepper update a truck ticket; reorder-last-week. | Archivo 900 + IBM Plex Mono; paper, steel ink, flour gold, signal red. |
+| `doren-booking` | Appointment diary (not a clinic clone): branch/specialty diary with open-slot grid. | Diary: branch + specialty chips re-render slots; booked slots disabled; confirm updates visit card. | Sora + Public Sans; clinical teal on white. |
+| `beloxxi-biscuits` | Biscuit pack wall: six-pack hero wall, flavour strip, Agbara factory story. | Carton builder: pack chips + carton stepper + destination update retailer order card. | Archivo Black + Archivo; biscuit gold, cracker red, hard offset shadows. |
+
+### B. Typography & substance upgrades
+
+| Site | Change | Widget |
+|---|---|---|
+| `tranquility-uyo-booking` | Display serif replaced with Sora 800 scale (clamp, 1.04–1.08 line-height, balance, 62ch prose); Public Sans body. | Three-hotel booker: hotel + room chips + nights stepper. |
+| `perfumes-for-less-scent-club` | Loved layout kept; Cormorant replaced with Archivo 900 + Newsreader italic scent notes, clearer tier hierarchy and meter. | Scent Club: tier cards + scent chips update points card. |
+| `muse-enugu-book-direct` | Bodoni replaced with Archivo 900; added suite/rates sample table, dining/pool cards, Enugu stay guide. | Suite picker (5 suites) + nights stepper with live total card. |
+
+### C. Expanded (were too compact)
+
+| Site | Added |
+|---|---|
+| `fresh-city-preorder` | Working add-to-box pre-order with day/time slots, how-it-works, filterable menu, bakery-week bake-day table, office/event/regulars cards, story, gallery. Ogba facts kept. |
+| `eljjays-room-dining` | Working QR tray (spot + course tabs), full-day menus, four-spaces section, billing/allergy guidance, gallery. Lokogoma facts kept. |
+
+### D. Visual assets
+
+| Site | Fix |
+|---|---|
+| `wasche-point-pickup` | Had zero photos. Rebuilt around a drawn visual system: bag/service tiles, 4-stop pickup route, van/WhatsApp strip, illustrated Order #WP-2041 tracker with advance/reset. No stock photos invented; footer states illustrations were drawn for the concept. All 4 locations/phones kept. |
+
+### E. Targeted upgrades & fixes
+
+| Site | Upgrade |
+|---|---|
+| `ifgreen-outgrowers` | Field ledger board: farmer delivery rows with PAID/DUE pills, gate summary, log-delivery action, product filter. Epe facts kept. |
+| `hairven-walk-in-queue` | Live queue board: service picker joins ticket #17, front-desk "call next" demo advances the queue. GRA Phase 2 facts kept. |
+| `crunch-fitness-class-booking` | Elevated volt/ink poster system: day tabs + class slots with spots-left meter and reserving that decrements spots. Lugbe classes/packages kept (only 1 local photo exists, used as hero). |
+| `blanche-dental-booking` | Fixed 3-step flow (branch with addresses, treatment + in-clinic/virtual, time grid) with disabled-state clarity and full branch details. |
+| `beverlys-hall-booking` | Rough edges fixed: working calendar (booked struck through, holds highlighted), event/guest/add-on quote builder. Gbagada facts kept. |
+| `luxor-abuja-gift-cards` | Live gift preview (treatment/amount/name/note/send-channel update the card), branch redemption. Maitama/Wuse 2 facts kept. |
+| `livestock-feeds` | Distributor order board by mill (Ikeja/Aba/Kano) with stock pills, feed-shelf filter. Since-1963 facts kept. |
+| `life-flour-mill` | Sapele river-mill order flow (flour + Sapele/Ilorin hub + bags), pack filter with real pack images. Jetty/650 MT facts kept. |
+| `grand-cereals` | Three-kitchens shelf (Home/Farm/Kennel) with product select routing enquiry to Jos/Onitsha/Kano. Plant facts kept. |
+| `olivet-heights-international-school` | Fixed: removed Tailwind CDN dependency (offline/broken-risk), self-contained page, working level + visit-day enquiry, map kept. GRA Phase 1 facts kept. |
+| `greenpath-parent-portal` | Gentle polish only (loved): type line-height/balance, darker muted text for contrast, focus-visible + active states, reduced-motion guard, and the previously static portal now responds (fee/report buttons + notice "Seen" receipts with status line). Layout, photos and content unchanged. |
+
+## Verification for Batch 3
+
+- Branch `redesign/muse-remaining-sites` created from `origin/redesign/batch-2-from-muse` (`299c345`); `git diff` confirms zero changes to protected templates (`eatright-office-lunch`, `patabah-booklist-pickup`, `tiny-toes-admissions`, `st-ives-patient-portal`, `prime-rose-admissions`, `gym-starllion-referrals`, `ecofitness-membership`) and all 11 Batch 1 + 2 rebuilds.
+- Every local image `src` in the 20 pages checked against its folder (JS-built image URLs checked separately): no missing files. `wasche-point-pickup` intentionally uses drawn CSS visuals (no `img/` on file).
+- All 20 inline `<script>` blocks pass `node --check`; all in-page `href="#…"` anchors resolve to existing IDs; sample data labelled on every widget.
