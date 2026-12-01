@@ -61,3 +61,28 @@ Templates: `tiny-toes-admissions` + `st-ives-patient-portal` (tiny-toes), `patab
 
 - All image `src` values checked against each folder's `img/` listing: no missing files.
 - Titles, ribbons and "Proposed next step" widgets present on all 5; JS widgets exercised headlessly (chip/slot, enquiry, check-in, ticket, city filter).
+
+## Batch 3: Done in this branch (`redesign/neon-remaining-sites`)
+
+Branched from `origin/redesign/batch-2-from-muse` (`299c345`). Completed all 20 remaining sites across four verified groups, with every page checked in headless Chrome (`1440x900` desktop and `390x844` mobile) for zero horizontal overflow, zero broken images, clean aspect-ratio framing (`dist <= 1.8`), and working vanilla-JS interactive widgets:
+
+- **Group A — Template-fatigue rebuilds (stale `style.css` removed):**
+  - `crown-flour-mill`: Warm flour-linen & crimson editorial mill storefront (`Fraunces` + `Plus Jakarta Sans`), 3-sack `object-fit: contain` hero, interactive 50kg bag/plant order desk, filterable 8-bag shelf, panoramic `3.1:1` Tincan Island mill photo.
+  - `doren-booking`: Sunlit clinical white/teal appointment diary (`Sora`), `4:3` Ajah hospital hero, interactive branch/specialty/slot booking desk, `4:3` CT & `3:2` ward photography, 3 Lagos branches.
+  - `beloxxi-biscuits`: Consumer-warm `template eat`-inspired biscuit showcase (`Gabarito`, Beloxxi royal blue/red/gold), 3-pack cutout hero, interactive carton order builder, filterable 5-pack wall, Agbara factory gallery.
+- **Group B — Typography, depth, expansion & visual assets:**
+  - `tranquility-uyo-booking`: `Cormorant Garamond` + `Plus Jakarta Sans` typography pass, `4:3` room framing, wired Phase 1/2/3 & room reservation widget.
+  - `perfumes-for-less-scent-club`: Preserved layout/palette; upgraded typography (`Playfair Display` + `DM Sans`) and `1:1` `object-fit: contain` bottle framing.
+  - `muse-enugu-book-direct`: Replaced spindly type with `Fraunces` + `Plus Jakarta Sans`, wired 5-suite switcher with landscape photos, added Enugu guide & dining hours.
+  - `fresh-city-preorder`: Expanded with interactive `+ Add` pre-order ticket + day/time slots, 4-slot Daily Oven Schedule, filterable 8-bake menu (`3:4` frames), and Office & Party Trays.
+  - `eljjays-room-dining`: Expanded with Kitchen & Bar Hours strip, filterable QR menu + live Room/Poolside Tray builder, and Lokogoma stay section.
+  - `wasche-point-pickup`: Replaced crude CSS bubbles/map with custom SVG brand mark, garment-care icon cards, interactive pickup scheduler, and 5-stage SVG route + order tracker (`#WP-2041`).
+- **Group C — Image framing & interactive upgrades:**
+  - `hairven-walk-in-queue`, `crunch-fitness-class-booking`, `blanche-dental-booking`, `beverlys-hall-booking`, `luxor-abuja-gift-cards`: Fixed portrait/landscape aspect-ratio mismatches and wired all interactive booking, timetable, hall-date, and gift-card widgets.
+- **Group D — Remaining agro rebuilds (stale `style.css` removed), school redesign & gentle polish:**
+  - `ifgreen-outgrowers`: Earthy cassava-linen & Epe green brand (`Fraunces` + `Plus Jakarta Sans`), interactive gate-delivery & payout tracker, filterable Staple/Industrial shelf.
+  - `livestock-feeds`: Heritage 1963 feed mill (`Space Grotesk` + `Plus Jakarta Sans`), panoramic `2.1:1` mill hero, interactive Ikeja/Aba/Kano distributor bag-order desk, `2:1` programme cards.
+  - `life-flour-mill`: Sapele riverfront flour mill (`Bricolage Grotesque` + `Plus Jakarta Sans`), 3-sack showcase, interactive 50kg bakery/distributor load estimator, panoramic `2.4:1` private jetty feature.
+  - `grand-cereals`: Multi-brand house (`Grand`, `Vital Feed`, `Binggo`) with SVG logos, filterable 8-product shelf, interactive distributor payment-reconciliation board.
+  - `olivet-heights-international-school`: Replaced generic Tailwind CDN page with a single-file emerald/ivory/gold school admissions concept (`Fraunces` + `Plus Jakarta Sans`), `3:2` campus photography, interactive Day/Boarding visit planner, and GRA Phase 1 Port Harcourt map.
+  - `greenpath-parent-portal`: Preserved loved `Gloock` + `DM Sans` cream/forest-green/gold bento hero & layout; gently refined image `object-position` and wired interactive First/Second term switching, PDF preview, and fee-checkout status messages.
