@@ -1,39 +1,92 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Greenstone Schools · Parent app (concept)</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Greenstone Schools · Parent noticeboard (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--g:#0f6b3a;--gd:#07391f;--o:#f2a531;--b:#2a66c9;--cr:#fbf7ee;--ink:#10201a}
-*{box-sizing:border-box;margin:0;padding:0}body{background:var(--cr);color:var(--ink);font-family:Inter,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.w{width:min(1240px,92vw);margin:0 auto}.rib{background:var(--gd);color:#cfe8d8;font-size:12px;text-align:center;padding:7px 12px}
-h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.045em;line-height:.92}
-header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}.lg{display:flex;align-items:center;gap:12px;font-family:'Bricolage Grotesque';font-weight:700;font-size:20px;letter-spacing:-.02em}.lg img{width:52px;height:52px;border-radius:50%;background:#fff}
-.bt{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:99px;font-weight:600;font-size:14px;background:var(--g);color:#fff;white-space:nowrap}.bt.o{background:var(--o);color:var(--gd)}
-.hero{position:relative;border-radius:36px;overflow:hidden;height:640px;margin-top:4px}.hero>img{width:100%;height:100%;object-fit:cover}.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,57,31,.92),rgba(7,57,31,.55) 50%,rgba(7,57,31,0) 75%)}
-.hc{position:absolute;z-index:2;left:56px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;color:#fff;max-width:560px}.hc h1{font-size:clamp(56px,7.4vw,112px)}.hc h1 span{color:var(--o)}.hc p{font-size:18px;opacity:.9;margin:22px 0 28px}
-.ph{position:absolute;z-index:3;right:64px;bottom:-1px;width:300px;background:#fff;border-radius:34px 34px 0 0;padding:18px 16px 26px;box-shadow:0 -10px 50px rgba(0,0,0,.25)}.ph .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.ph .top b{font-family:'Bricolage Grotesque';font-size:20px}.ph .top span{background:var(--o);color:var(--gd);font-weight:700;font-size:12px;border-radius:99px;padding:4px 10px}
-.n{display:flex;gap:12px;padding:12px;border-radius:18px;background:#f5f3ec;margin-bottom:8px}.n i{width:6px;border-radius:6px;flex:none}.n small{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.06em}.n b{display:block;font-size:15px;margin:2px 0}.n span{font-size:12px;color:#5d6a63}
-.ch{display:flex;gap:6px;margin-top:12px}.ch span{flex:1;text-align:center;font-size:11px;font-weight:600;border-radius:10px;padding:8px 0;background:#e7f2eb;color:var(--g)}
-.sec{padding:110px 0 0}.sec h2{font-size:clamp(46px,6vw,92px)}.sec h2 em{font-style:normal;color:var(--g)}
-.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}.t{border-radius:30px;padding:30px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}.t:nth-child(1){background:var(--g)}.t:nth-child(2){background:var(--o);color:var(--gd)}.t:nth-child(3){background:var(--b)}.t .ic{font-family:'Bricolage Grotesque';font-weight:800;font-size:84px;line-height:1;letter-spacing:-.05em}.t h3{font-size:34px}.t p{font-size:15px;opacity:.9;margin-top:8px}
-.cal{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px}.d{background:#fff;border-radius:24px;padding:20px;min-height:170px;border:1px solid #ece6d6}.d b{font-family:'Bricolage Grotesque';font-size:46px;letter-spacing:-.05em;display:block}.d small{font-weight:600;color:#7b857f;font-size:12px;text-transform:uppercase}.d span{display:inline-block;margin-top:18px;font-size:13px;font-weight:600;border-radius:99px;padding:6px 12px}
-.mo{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px;margin-top:40px}.mo figure{position:relative;border-radius:26px;overflow:hidden}.mo figure:first-child{grid-row:1/3}.mo img{width:100%;height:100%;object-fit:cover}.mo figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:99px;padding:7px 14px;font-weight:600;font-size:13px}
-.cta{margin-top:110px;background:var(--gd);color:#fff;border-radius:36px;padding:60px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}.cta h2{font-size:clamp(44px,5.4vw,84px)}.cta h2 span{color:var(--o)}.cta img{border-radius:24px;width:100%;height:280px;object-fit:cover}.cta p{opacity:.85;margin:22px 0 26px;font-size:15px;line-height:1.6}
-.nt{font-size:13px;color:#6f7a73;margin-top:16px}footer{padding:26px 0;font-size:13px;color:#6f7a73}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:900px){header .bt{display:none}.lg{font-size:17px}.hero{height:auto;border-radius:26px;padding-bottom:0}.hero>img{position:absolute;inset:0}.hero:after{background:linear-gradient(180deg,rgba(7,57,31,.9),rgba(7,57,31,.75) 60%,rgba(7,57,31,.55))}.hc{position:relative;left:auto;padding:40px 24px 30px}.hc p{font-size:16px}
-.ph{position:relative;right:auto;width:auto;margin:0 16px;bottom:0}.tri{grid-template-columns:1fr}.t{min-height:220px}.cal{grid-template-columns:1fr 1fr}.d:last-child{grid-column:1/3}.mo{grid-template-columns:1fr 1fr;grid-template-rows:240px 160px 160px}.mo figure:first-child{grid-column:1/3;grid-row:auto}.cta{grid-template-columns:1fr;padding:34px 22px}.cta img{height:200px}.sec{padding-top:80px}.cta{margin-top:80px}}
+:root{--gr:#125c36;--gr2:#08381f;--go:#f2a531;--bl:#2457b8;--cr:#faf5ea;--ink:#111c16;--mu:#5d6961}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--cr);color:var(--ink);font-family:"Plus Jakarta Sans",sans-serif;font-size:15.5px;line-height:1.5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:.92;letter-spacing:-.01em;text-wrap:balance}
+.w{width:min(1240px,92vw);margin:0 auto}
+.rib{background:var(--gr2);color:#d7ebdf;font-size:12px;text-align:center;padding:7px 12px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:2px solid var(--ink)}
+.lg{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}.lg img{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:#fff}
+header nav{display:flex;gap:24px;font-weight:600;font-size:14.5px}
+.bt{display:inline-block;padding:13px 22px;font-weight:700;font-size:14.5px;background:var(--gr);color:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);white-space:nowrap;cursor:pointer;font-family:"Plus Jakarta Sans",sans-serif}
+.bt.go{background:var(--go);color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;padding:44px 0 0;align-items:center}
+.hero h1{font-size:clamp(60px,8.2vw,126px)}.hero h1 i{color:var(--gr)}
+.hero p{font-size:18px;color:var(--mu);max-width:450px;margin:20px 0 26px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}.tags span{background:#fff;border:2px solid var(--ink);padding:5px 12px;font-size:13px;font-weight:700}
+.himg{position:relative}.himg img{width:100%;height:460px;object-fit:cover;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.stripes{display:flex;height:18px;margin-top:56px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}.stripes i{flex:1}
+.sec{padding:92px 0 0}.hd{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:28px;flex-wrap:wrap}
+.hd h2{font-size:clamp(48px,6vw,90px)}.hd h2 i{color:var(--gr)}.hd p{max-width:370px;color:var(--mu)}
+.lab{display:inline-block;background:var(--go);border:2px solid var(--ink);padding:4px 12px;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.filts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.fbtn{border:2px solid var(--ink);background:#fff;padding:9px 16px;font-weight:700;font-size:13.5px;cursor:pointer;font-family:"Plus Jakarta Sans",sans-serif}
+.fbtn[aria-pressed="true"]{background:var(--ink);color:#fff}
+.board{display:grid;grid-template-columns:1fr 310px;border:2px solid var(--ink);background:#fff;box-shadow:8px 8px 0 var(--ink)}
+.blist{padding:8px 26px}.nitem{display:grid;grid-template-columns:10px 1fr auto;gap:14px;align-items:center;padding:18px 0;border-bottom:1.5px solid #e7e0d0}
+.nitem:last-child{border-bottom:0}.nitem.hide{display:none}
+.nitem i{height:44px;border-radius:6px}.nitem small{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.nitem b{display:block;font-size:17px;margin:2px 0}.nitem p{font-size:13.5px;color:var(--mu)}
+.ack{border:2px solid var(--ink);background:var(--cr);padding:9px 14px;font-weight:700;font-size:13px;cursor:pointer;font-family:"Plus Jakarta Sans",sans-serif;white-space:nowrap}
+.ack[aria-pressed="true"]{background:var(--gr);color:#fff}
+.bside{background:var(--gr);color:#fff;padding:26px;border-left:2px solid var(--ink);display:flex;flex-direction:column;gap:14px}
+.bside h3{font-size:34px;color:#fff}.bside .r{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.28);padding:8px 0;font-size:14.5px}
+.bar{height:10px;background:var(--gr2);border:1.5px solid #fff}.bar i{display:block;height:100%;background:var(--go);width:25%;transition:width .25s ease}
+.chs{display:flex;gap:6px}.chs span{flex:1;text-align:center;border:1.5px solid #fff;padding:6px 4px;font-size:11.5px;font-weight:700}
+.nt{font-size:13px;color:var(--mu);margin-top:16px}
+.cal{display:grid;grid-template-columns:repeat(5,1fr);border:2px solid var(--ink);background:#fff}
+.day{padding:20px;border-right:2px solid var(--ink)}.day:last-child{border-right:0}
+.day small{font-size:12px;font-weight:700;text-transform:uppercase;color:var(--mu)}.day b{font-family:"Instrument Serif",serif;font-size:48px;display:block;line-height:1}
+.day span{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;padding:4px 10px;border:1.5px solid var(--ink);background:var(--cr)}
+.day.hi span{background:var(--go)}
+.mo{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:230px 230px;gap:16px}
+.mo figure{position:relative;border:2px solid var(--ink);overflow:hidden}.mo figure:first-child{grid-row:1/3}
+.mo img{width:100%;height:100%;object-fit:cover}.mo figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border:2px solid var(--ink);padding:5px 12px;font-weight:700;font-size:12.5px}
+.cta{margin-top:92px;background:var(--gr2);color:var(--cr);padding:60px 0}.cta .w{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.cta h2{font-size:clamp(46px,6vw,88px)}.cta h2 i{color:var(--go)}.cta p{opacity:.88;margin:14px 0 22px;font-size:15.5px}
+.cta img{width:100%;height:280px;object-fit:cover;border:2px solid var(--go)}
+footer{background:var(--gr2);color:#9cb8a8;padding:0 0 26px;font-size:13px}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #24573b;padding-top:18px}
+@media(max-width:900px){header nav{display:none}.hero,.board,.cta .w{grid-template-columns:1fr}.himg img{height:300px}.bside{border-left:0;border-top:2px solid var(--ink)}.cal{grid-template-columns:1fr 1fr}.day{border-bottom:2px solid var(--ink)}.mo{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px}.mo figure:first-child{grid-column:1/3;grid-row:auto}.sec{padding-top:68px}.cta{margin-top:68px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
 </style></head><body>
 <div class="rib"><b>Concept by Ofonime Usuyak</b>, not the official Greenstone Schools website. Photos and details are from greenstoneschools.sch.ng.</div>
-<div class="w"><header><div class="lg"><img src="img/b578feb3.jpg" alt="Greenstone Schools crest">Greenstone Schools</div><a class="bt" href="#app">Parent app</a></header>
-<section class="hero"><img src="img/026d7e4d.jpg" alt="Greenstone pupils in the STEAM lab"><div class="hc"><h1>Every notice.<br><span>Every parent.</span></h1><p>One tap from school to home.</p><div><a class="bt o" href="#app">See the app</a></div></div>
-<div class="ph"><div class="top"><b>Today</b><span>3 new</span></div><div class="n"><i style="background:#f2a531"></i><div><small style="color:#f2a531">Event</small><b>Cultural Day</b><span>Fri · come in traditional attire</span></div></div><div class="n"><i style="background:#1f8a4c"></i><div><small style="color:#1f8a4c">Notice</small><b>Science lab week</b><span>Primary 4 – 6</span></div></div><div class="n"><i style="background:#2a66c9"></i><div><small style="color:#2a66c9">Reminder</small><b>Resumption</b><span>Mon · 7:30am gate opens</span></div></div><div class="ch"><span>App</span><span>SMS</span><span>WhatsApp</span></div></div></section>
-<section class="sec" id="app"><h2>Send once.<br><em>Reach all.</em></h2>
-<div class="tri"><div class="t"><div class="ic">01</div><div><h3>Post</h3><p>Notice, event or reminder.</p></div></div><div class="t"><div class="ic">02</div><div><h3>Pick a class</h3><p>Creche, Nursery or Primary.</p></div></div><div class="t"><div class="ic">03</div><div><h3>Delivered</h3><p>App, SMS and WhatsApp. See who read it.</p></div></div></div>
-<p class="nt">Illustration of a feature we can build. Not live today. Notices and dates are samples.</p></section>
-<section class="sec"><h2>The week, <em>at a glance.</em></h2>
-<div class="cal"><div class="d"><small>Mon</small><b>12</b><span style="background:#e7f2eb;color:#0f6b3a">Assembly</span></div><div class="d"><small>Tue</small><b>13</b><span style="background:#e6eefb;color:#2a66c9">ICT club</span></div><div class="d"><small>Wed</small><b>14</b><span style="background:#e7f2eb;color:#0f6b3a">Science lab</span></div><div class="d"><small>Thu</small><b>15</b><span style="background:#fdf0d8;color:#8a5a00">Ballet</span></div><div class="d"><small>Fri</small><b>16</b><span style="background:#f2a531;color:#07391f">Cultural Day</span></div></div>
-<p class="nt">Sample week.</p></section>
-<section class="sec"><h2>Life at <em>Greenstone.</em></h2>
-<div class="mo"><figure><img src="img/c590e616.jpg" alt="Cultural day at Greenstone"><figcaption>Cultural Day</figcaption></figure><figure><img src="img/b1cf8f5f.jpg" alt="ICT laboratory"><figcaption>ICT lab</figcaption></figure><figure><img src="img/d61f5d0d.webp" alt="Science lab"><figcaption>Science</figcaption></figure><figure><img src="img/f03a77c2.jpg" alt="Ballet performance"><figcaption>Dance</figcaption></figure><figure><img src="img/74f2f142.jpg" alt="Laboratory"><figcaption>Labs</figcaption></figure></div></section>
-<section class="cta"><div><h2>Admission is <span>ongoing.</span></h2><p>Creche · Nursery · Primary<br>Plot 15 Walter Akpana Layout, off 394 Ikwerre Road, Rumuepirikom, Port Harcourt</p><a class="bt o" href="#app">info@greenstoneschools.sch.ng</a></div><img src="img/87b3ad8b.jpg" alt="Greenstone Schools building"></section></div>
+<div class="w"><header><div class="lg"><img src="img/b578feb3.jpg" alt="Greenstone Schools crest">Greenstone Schools</div><nav><a href="#board">Notices</a><a href="#week">Term week</a><a href="#life">Campus</a></nav><a class="bt" href="#board">Parent board</a></header>
+<section class="hero"><div><h1>Every notice.<br><i>Every parent.</i></h1><p>One school noticeboard for Rumuepirikom families. Post once and reach parents by app, SMS and WhatsApp with read receipts.</p>
+<div class="tags"><span>Creche</span><span>Nursery</span><span>Primary</span></div><a class="bt go" href="#board">Open noticeboard</a></div>
+<div class="himg"><img src="img/026d7e4d.jpg" alt="Greenstone pupils in the STEAM lab"></div></section>
+<div class="stripes"><i style="background:var(--gr)"></i><i style="background:var(--go)"></i><i style="background:var(--bl)"></i><i style="background:var(--gr2)"></i><i style="background:var(--go)"></i></div>
+<section class="sec" id="board"><div class="hd"><div><span class="lab">Proposed next step</span><h2>Send once. <i>Reach all.</i></h2></div><p>Filter notices by school section and tap acknowledge to test parent read receipts.</p></div>
+<div class="filts" id="fBar">
+<button type="button" class="fbtn" data-f="*" aria-pressed="true">All classes</button>
+<button type="button" class="fbtn" data-f="Creche" aria-pressed="false">Creche</button>
+<button type="button" class="fbtn" data-f="Nursery" aria-pressed="false">Nursery</button>
+<button type="button" class="fbtn" data-f="Primary" aria-pressed="false">Primary</button></div>
+<div class="board"><div class="blist" id="nList">
+<div class="nitem" data-c="All"><i style="background:var(--go)"></i><div><small style="color:#9a6000">Event · All classes</small><b>Cultural Day this Friday</b><p>Pupils come in traditional attire. Parents welcome from 10:00am.</p></div><button type="button" class="ack" aria-pressed="true">Read ✓</button></div>
+<div class="nitem" data-c="Primary"><i style="background:var(--gr)"></i><div><small style="color:var(--gr)">Notice · Primary 4 – 6</small><b>Science lab practical week</b><p>Lab coats stay in school lockers from Monday to Wednesday.</p></div><button type="button" class="ack" aria-pressed="false">Acknowledge</button></div>
+<div class="nitem" data-c="Creche"><i style="background:var(--bl)"></i><div><small style="color:var(--bl)">Reminder · Creche &amp; Nursery</small><b>Resumption gate hours</b><p>School gate opens 7:30am sharp on Monday.</p></div><button type="button" class="ack" aria-pressed="false">Acknowledge</button></div>
+<div class="nitem" data-c="Nursery"><i style="background:var(--go)"></i><div><small style="color:#9a6000">Club · Nursery &amp; Primary</small><b>Ballet &amp; ICT showcase</b><p>Thursday afternoon open session in the main hall.</p></div><button type="button" class="ack" aria-pressed="false">Acknowledge</button></div></div>
+<aside class="bside"><h3>Read receipts</h3>
+<div class="r"><span>Acknowledged</span><b id="rCount">1 of 4</b></div>
+<div class="bar" aria-hidden="true"><i id="rBar"></i></div>
+<p style="font-size:14px;opacity:.9" id="rMsg" role="status">Tap Acknowledge on any notice to record a sample parent read receipt.</p>
+<div class="chs"><span>App</span><span>SMS</span><span>WhatsApp</span></div></aside></div>
+<p class="nt">Illustration of a feature we can build. Not live today. Notices, dates and receipts are samples.</p></section>
+<section class="sec" id="week"><div class="hd"><h2>The week, <i>at a glance.</i></h2><p>Sample term week across Creche, Nursery and Primary.</p></div>
+<div class="cal"><div class="day"><small>Mon</small><b>12</b><span>Assembly</span></div><div class="day"><small>Tue</small><b>13</b><span>ICT club</span></div><div class="day"><small>Wed</small><b>14</b><span>Science lab</span></div><div class="day"><small>Thu</small><b>15</b><span>Ballet</span></div><div class="day hi"><small>Fri</small><b>16</b><span>Cultural Day</span></div></div></section>
+<section class="sec" id="life"><div class="hd"><h2>Life at <i>Greenstone.</i></h2></div>
+<div class="mo"><figure><img src="img/c590e616.jpg" alt="Cultural day at Greenstone" loading="lazy"><figcaption>Cultural Day</figcaption></figure><figure><img src="img/b1cf8f5f.jpg" alt="ICT laboratory" loading="lazy"><figcaption>ICT lab</figcaption></figure><figure><img src="img/d61f5d0d.webp" alt="Science lab" loading="lazy"><figcaption>Science</figcaption></figure><figure><img src="img/f03a77c2.jpg" alt="Ballet performance" loading="lazy"><figcaption>Dance</figcaption></figure><figure><img src="img/74f2f142.jpg" alt="Laboratory" loading="lazy"><figcaption>Labs</figcaption></figure></div></section></div>
+<section class="cta"><div class="w"><div><h2>Admission is <i>ongoing.</i></h2><p>Creche · Nursery · Primary<br>Plot 15 Walter Akpana Layout, off 394 Ikwerre Road, Rumuepirikom, Port Harcourt<br>info@greenstoneschools.sch.ng</p><a class="bt go" href="#board">View parent board</a></div><img src="img/87b3ad8b.jpg" alt="Greenstone Schools building" loading="lazy"></div></section>
 <footer><div class="w"><span>Concept by Ofonime Usuyak for Greenstone Schools. Not the official website.</span><span>Photos and details from greenstoneschools.sch.ng</span></div></footer>
+<script>
+(function(){
+function sync(){var all=document.querySelectorAll(".ack"),done=document.querySelectorAll('.ack[aria-pressed="true"]').length;document.getElementById("rCount").textContent=done+" of "+all.length;document.getElementById("rBar").style.width=Math.round(done/all.length*100)+"%";}
+document.getElementById("nList").addEventListener("click",function(e){var b=e.target.closest(".ack");if(!b)return;var on=b.getAttribute("aria-pressed")==="true";b.setAttribute("aria-pressed",on?"false":"true");b.textContent=on?"Acknowledge":"Read ✓";sync();document.getElementById("rMsg").textContent="Sample only: receipt updated for this notice. No message was sent.";});
+document.getElementById("fBar").addEventListener("click",function(e){var b=e.target.closest(".fbtn");if(!b)return;document.querySelectorAll(".fbtn").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");var f=b.dataset.f;document.querySelectorAll(".nitem").forEach(function(n){n.classList.toggle("hide",f!=="*"&&n.dataset.c!=="All"&&n.dataset.c!==f)});});
+sync();
+})();
+</script>
 </body></html>

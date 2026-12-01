@@ -1,43 +1,108 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Ultra Taste · Chat ordering (concept)</title>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Ultra Taste · Weekly soup pots (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--pu:#3b1d5e;--pu2:#5a2f8a;--go:#e2b34a;--cr:#faf6ef;--ch:#e7f6e9;--gn:#1f9d55;--ink:#1c1426;--mu:#77708a}
-*{box-sizing:border-box;margin:0;padding:0}body{background:var(--cr);color:var(--ink);font-family:"Instrument Sans",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.w{width:min(1240px,92vw);margin:0 auto}.rib{background:var(--pu);color:#eadcff;font-size:12px;text-align:center;padding:7px 12px}
-header{display:flex;justify-content:space-between;align-items:center;padding:14px 0}header img{height:64px}header nav{display:flex;gap:28px;font-weight:500;font-size:15px}
-.bt{display:inline-block;padding:14px 24px;border-radius:14px;font-weight:600;font-size:15px;background:var(--pu);color:#fff;white-space:nowrap}.bt.g{background:var(--gn)}.bt.o{background:transparent;border:1.5px solid var(--pu);color:var(--pu)}
-h1,h2,h3{font-family:"Young Serif",serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:30px 0 0}.hero h1{font-size:clamp(52px,6.4vw,96px);color:var(--pu)}.hero h1 span{color:var(--go)}.hero p{font-size:19px;color:var(--mu);max-width:440px;margin:22px 0 28px;line-height:1.5}.hb{display:flex;gap:10px;flex-wrap:wrap}
-.chat{background:#fff;border-radius:34px;box-shadow:0 30px 70px rgba(59,29,94,.18);overflow:hidden;max-width:440px;justify-self:center;width:100%}.ch{background:var(--pu);color:#fff;padding:16px 20px;display:flex;align-items:center;gap:12px}.ch .av{width:42px;height:42px;border-radius:50%;background:#fff url(img/6ed1499b.webp) center/80% no-repeat}.ch b{display:block;font-size:16px}.ch span{font-size:12px;opacity:.75}
-.cb{background:#f3eee6;padding:18px 16px;display:flex;flex-direction:column;gap:10px}.m{max-width:82%;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.4;background:#fff}.m.me{align-self:flex-end;background:var(--ch)}.m small{display:block;font-size:10px;color:var(--mu);text-align:right;margin-top:2px}
-.opts{display:flex;flex-wrap:wrap;gap:6px}.opts span{background:#fff;border:1.5px solid var(--pu2);color:var(--pu2);border-radius:99px;padding:7px 12px;font-size:13px;font-weight:600}.opts .on{background:var(--pu2);color:#fff}
-.card{background:#fff;border-radius:16px;overflow:hidden;max-width:82%}.card img{height:120px;width:100%;object-fit:cover;object-position:top}.card div{padding:10px 14px;font-size:13px}.card b{font-size:15px;display:block}
-.sec{padding:110px 0 0}.hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px;flex-wrap:wrap}.hd h2{font-size:clamp(44px,5.4vw,80px);color:var(--pu)}.hd h2 span{color:var(--go)}.hd p{max-width:380px;color:var(--mu);font-size:17px}
-.lab{display:inline-block;background:#efe6fa;color:var(--pu2);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:14px}
-.how{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.hw{background:#fff;border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:10px;border:1px solid #ece4f5}.hw b{font-family:"Young Serif";font-size:44px;color:var(--go);line-height:1}.hw h3{font-size:24px;color:var(--pu)}.hw p{font-size:15px;color:var(--mu)}
-.nt{font-size:13px;color:var(--mu);margin-top:16px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pc{position:relative;border-radius:30px;overflow:hidden;min-height:420px;color:#fff}.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.pc:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(28,20,38,.85))}.pc div{position:absolute;left:28px;right:28px;bottom:26px;z-index:2}.pc h3{font-size:40px}.pc p{opacity:.85;margin-top:6px}
-.svc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.svc span{background:#fff;border:1px solid #ece4f5;border-radius:99px;padding:12px 18px;font-weight:600;color:var(--pu)}
-.vis{margin-top:110px;background:var(--pu);color:#fff;border-radius:36px;padding:54px;display:grid;grid-template-columns:1.1fr 1fr 300px;gap:30px;align-items:center}.vis h2{font-size:clamp(44px,5vw,76px)}.vis h2 span{color:var(--go)}.vis p{opacity:.85;margin:4px 0}.vis img{border-radius:24px;height:240px;width:100%;object-fit:cover}
+:root{--pl:#3d1952;--pl2:#f4eef9;--rd:#d9481e;--gd:#f5c13b;--ink:#1b1322;--mu:#6d6377;--ln:#e6dfee}
+*{box-sizing:border-box;margin:0;padding:0}body{background:#fff;color:var(--ink);font-family:Gabarito,sans-serif;font-size:16px;line-height:1.5;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:.94;text-wrap:balance}
+.w{width:min(1260px,92vw);margin:0 auto}
+.rib{background:var(--pl);color:#eadcf7;font-size:12px;text-align:center;padding:7px 12px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0}
+header img{height:54px}header nav{display:flex;gap:26px;font-weight:600}
+.bt{display:inline-block;background:var(--rd);color:#fff;border-radius:12px;padding:13px 22px;font-weight:600;white-space:nowrap;border:0;cursor:pointer;font-family:Gabarito,sans-serif;font-size:16px}
+.bt.p{background:var(--pl)}.bt.g{background:var(--gd);color:var(--ink)}
+.hero{position:relative;text-align:center;padding:36px 0 0}
+.hero h1{font-size:clamp(54px,8.8vw,144px)}.hero h1 span{color:var(--pl)}.hero h1 em{font-style:normal;color:var(--rd)}
+.hero p{font-size:19px;color:var(--mu);max-width:540px;margin:20px auto 26px}
+.hb{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pots{display:flex;justify-content:center;align-items:end;margin-top:34px;gap:16px}
+.pots img{width:28%;height:260px;object-fit:cover;border-radius:28px}
+.pots img:nth-child(2){width:40%;height:330px;box-shadow:0 24px 55px rgba(61,25,82,.16)}
+.tag{position:absolute;background:var(--gd);color:var(--ink);border-radius:99px;padding:8px 16px;font-weight:800;transform:rotate(-5deg)}
+.sec{padding:96px 0 0}.hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px;flex-wrap:wrap}
+.hd h2{font-size:clamp(42px,5.6vw,84px)}.hd h2 span{color:var(--pl)}.hd p{max-width:380px;color:var(--mu)}
+.lab{display:inline-block;background:var(--pl2);color:var(--pl);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:14px}
+.plan{background:var(--pl2);border-radius:32px;padding:28px;display:grid;grid-template-columns:1fr 340px;gap:20px}
+.soups{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.sp{background:#fff;border-radius:22px;padding:18px;text-align:left;border:2px solid transparent;cursor:pointer;font-family:Gabarito,sans-serif}
+.sp[aria-pressed="true"]{border-color:var(--pl);background:#fff}
+.sp span{display:inline-block;background:var(--pl);color:#fff;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:600;margin-bottom:8px}
+.sp[aria-pressed="true"] span{background:var(--rd)}
+.sp b{display:block;font-size:20px;line-height:1.1}.sp small{color:var(--mu);font-size:13.5px}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.opt{background:#fff;border-radius:99px;padding:9px 16px;font-weight:600;font-size:14px;border:1.5px solid var(--ln);cursor:pointer;font-family:Gabarito,sans-serif}
+.opt[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sum{background:#fff;border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.sum h3{font-size:26px}
+.ctr{display:flex;justify-content:space-between;align-items:center;border:1.5px solid var(--ln);border-radius:14px;padding:10px 14px}
+.ctr b{font-size:24px;min-width:28px;text-align:center}
+.ctr button{width:32px;height:32px;border-radius:50%;background:var(--pl2);color:var(--pl);font-weight:800;font-size:18px;border:0;cursor:pointer;font-family:Gabarito,sans-serif}
+.sum .row{display:flex;justify-content:space-between;font-weight:600;border-top:1px dashed var(--ln);padding-top:10px;font-size:15px}
+.smsg{font-size:13.5px;color:var(--mu)}
+.nt{font-size:13px;color:var(--mu);margin-top:14px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.why div{border:2px solid var(--ink);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.why b{font-size:40px;color:var(--rd);line-height:1}.why h3{font-size:24px}.why p{color:var(--mu);font-size:15px}
+.svc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.svc span{background:#f7f5f9;border-radius:99px;padding:11px 18px;font-weight:600;color:var(--pl)}
+.ct{margin:96px 0 0;background:var(--pl);color:#fff;border-radius:32px;padding:48px;display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.ct h2{font-size:clamp(42px,6vw,88px)}.ct h2 span{color:var(--gd)}.ct p{font-size:16px;opacity:.9}
 footer{padding:26px 0;font-size:13px;color:var(--mu)}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:900px){header nav{display:none}header img{height:50px}.hero,.split{grid-template-columns:1fr;gap:30px}.hero p{font-size:17px}.how{grid-template-columns:1fr 1fr}.hw{padding:18px}.hw b{font-size:34px}.hw h3{font-size:20px}.pc{min-height:380px}.vis{grid-template-columns:1fr;padding:32px 24px;border-radius:28px}.sec{padding-top:80px}.vis{margin-top:80px}}
+@media(max-width:900px){header nav{display:none}header img{height:44px}.pots{flex-direction:column;align-items:stretch}.pots img,.pots img:nth-child(2){width:100%;height:220px}.tag{display:none}.plan{grid-template-columns:1fr;padding:16px;border-radius:24px}.soups,.why{grid-template-columns:1fr 1fr}.ct{padding:32px 24px}.sec{padding-top:70px}.ct{margin-top:70px}}
 </style></head><body>
 <div class="rib"><b>Concept by Ofonime Usuyak</b>, not the official Ultra Taste website. Photos and details are from ultrataste.com.ng.</div>
-<div class="w"><header><img src="img/6ed1499b.webp" alt="Ultra Taste Catering Services logo"><nav><a href="#how">How it works</a><a href="#menu">Soups &amp; catering</a><a href="#visit">Visit</a></nav><a class="bt g" href="#how">Order by chat</a></header>
-<section class="hero"><div><h1>Your soup order,<br><span>in one chat.</span></h1><p>Pick a soup, choose a size, pay and set delivery, all inside a chat. No back-and-forth. Event quotes work the same way.</p><div class="hb"><a class="bt g" href="#how">Start a chat order</a><a class="bt o" href="#menu">Catering quotes</a></div></div>
-<div class="chat"><div class="ch"><span class="av"></span><div><b>Ultra Taste</b><span>Order assistant · sample</span></div></div><div class="cb">
-<div class="m">Hi! What would you like today?<div class="opts" style="margin-top:8px"><span class="on">Soup order</span><span>Event quote</span><span>Canteen</span></div></div>
-<div class="m me">Soup order<small>10:02</small></div>
-<div class="card"><img src="img/97c6cfa9.jpg" alt="Ogbono soup in containers"><div><b>Ogbono soup</b>Choose a size · ₦ sample</div></div>
-<div class="m">Which size?<div class="opts" style="margin-top:8px"><span>1 litre</span><span class="on">2 litres</span><span>4 litres</span></div></div>
-<div class="m me">2 litres, deliver Saturday<small>10:03</small></div>
-<div class="m">Done ✓ Total ₦ sample. Tap to pay, and we'll confirm your delivery slot.</div></div></div></section>
-<section class="sec" id="how"><div class="hd"><div><span class="lab">Proposed next step</span><h2>Order in <span>four taps.</span></h2></div><p>An ordering assistant on your chat line. It takes soup orders and event enquiries day or night, then hands confirmed orders to your kitchen.</p></div>
-<div class="how"><div class="hw"><b>1</b><h3>Pick</h3><p>Soup, tray or event.</p></div><div class="hw"><b>2</b><h3>Size</h3><p>Litres or guest count.</p></div><div class="hw"><b>3</b><h3>Pay</h3><p>Secure link in the chat.</p></div><div class="hw"><b>4</b><h3>Done</h3><p>Kitchen gets the order.</p></div></div>
-<p class="nt">Illustration of a feature we can build. Not live today. Sizes, prices and times are samples; photos are from Ultra Taste.</p></section>
-<section class="sec" id="menu"><div class="split"><div class="pc"><img src="img/97c6cfa9.jpg" alt="Ogbono soup by Ultra Taste"><div><h3>Special soup orders</h3><p>Your favourite Nigerian soups, without the kitchen stress.</p></div></div><div class="pc"><img src="img/2874bb08.jpg" alt="Ultra Taste buffet setup"><div><h3>Catering for every gathering</h3><p>Weddings, corporate, birthdays and buffets.</p></div></div></div>
+<div class="w"><header><img src="img/6ed1499b.webp" alt="Ultra Taste Catering Services logo"><nav><a href="#plan">Soup pots</a><a href="#how">How it works</a><a href="#visit">Catering</a></nav><a class="bt" href="#plan">Order a pot</a></header>
+<section class="hero"><h1>Rich soups.<br><span>Zero</span> <em>stress.</em></h1><p>Pick your soup, choose a pot size and set your Lagos delivery day. Cooked fresh in Ogba-Ikeja, ready for the week.</p>
+<div class="hb"><a class="bt" href="#plan">Build a soup pot</a><a class="bt p" href="#visit">Event catering</a></div>
+<div class="pots"><img src="img/2874bb08.jpg" alt="Ultra Taste buffet setup"><img src="img/97c6cfa9.jpg" alt="Ogbono soup in containers by Ultra Taste"><img src="img/24c0d7ef.jpg" alt="The Ultra Taste catering team"></div>
+<span class="tag" style="left:4%;top:56%">Cooked fresh in Ogba</span><span class="tag" style="right:4%;top:60%;transform:rotate(5deg);background:#fff;border:2px solid var(--ink)">1L · 2L · 4L pots</span></section>
+<section class="sec" id="plan"><div class="hd"><div><span class="lab">Proposed next step</span><h2>Your soup pot,<br><span>sorted in taps.</span></h2></div><p>No back-and-forth DMs. Choose your soup, litre size and delivery day; the kitchen receives a confirmed order.</p></div>
+<div class="plan"><div>
+<div class="soups" id="soupGrid">
+<button type="button" class="sp" data-s="Ogbono soup" aria-pressed="true"><span>Popular</span><b>Ogbono soup</b><small>Rich draw, assorted meat</small></button>
+<button type="button" class="sp" data-s="Egusi soup" aria-pressed="false"><span>Classic</span><b>Egusi soup</b><small>Melon seed &amp; leafy greens</small></button>
+<button type="button" class="sp" data-s="Efo Riro" aria-pressed="false"><span>Lagos fav</span><b>Efo Riro</b><small>Slow-simmered pepper base</small></button>
+<button type="button" class="sp" data-s="Edikang Ikong" aria-pressed="false"><span>Fresh</span><b>Edikang Ikong</b><small>Loaded waterleaf &amp; ugwu</small></button>
+<button type="button" class="sp" data-s="Banga soup" aria-pressed="false"><span>Rich</span><b>Banga soup</b><small>Palm fruit &amp; spices</small></button>
+<button type="button" class="sp" data-s="Pepper soup" aria-pressed="false"><span>Warm</span><b>Pepper soup</b><small>Goat meat or catfish</small></button></div>
+<div class="opts" id="sizeRow" role="group" aria-label="Pot size">
+<button type="button" class="opt" data-sz="1 litre" aria-pressed="false">1 litre</button>
+<button type="button" class="opt" data-sz="2 litres" aria-pressed="true">2 litres</button>
+<button type="button" class="opt" data-sz="4 litres" aria-pressed="false">4 litres</button></div>
+<div class="opts" id="dayRow" role="group" aria-label="Delivery day">
+<button type="button" class="opt" data-d="Thursday" aria-pressed="false">Deliver Thu</button>
+<button type="button" class="opt" data-d="Friday" aria-pressed="false">Deliver Fri</button>
+<button type="button" class="opt" data-d="Saturday" aria-pressed="true">Deliver Sat</button></div></div>
+<aside class="sum"><h3>Your pot order</h3>
+<div class="ctr"><span>Number of pots</span><span style="display:flex;align-items:center;gap:10px"><button type="button" id="minus" aria-label="Fewer pots">−</button><b id="qty">1</b><button type="button" id="plus" aria-label="More pots">+</button></span></div>
+<div class="row"><span>Soup</span><b id="outSoup">Ogbono soup</b></div>
+<div class="row"><span>Size</span><b id="outSize">2 litres</b></div>
+<div class="row"><span>Delivery</span><b id="outDay">Saturday</b></div>
+<div class="row"><span>Total</span><b>₦ sample</b></div>
+<p class="smsg" id="ordMsg" role="status">Tap any soup, size or day to preview your pot order. Samples only.</p>
+<button type="button" class="bt" id="ordBtn">Confirm soup order (sample)</button></aside></div>
+<p class="nt">Illustration of a feature we can build. Not live today. Soups, sizes and prices are samples; photos and services are from Ultra Taste.</p></section>
+<section class="sec" id="how"><div class="hd"><h2>Also catering for <span>every gathering.</span></h2><p>Weddings, corporate lunches, buffets and canteen management across Lagos.</p></div>
+<div class="why">
+<div><b>01</b><h3>Pick</h3><p>Soup pot, food tray or event menu.</p></div>
+<div><b>02</b><h3>Size</h3><p>Litres for home or guest count for events.</p></div>
+<div><b>03</b><h3>Pay</h3><p>One clean payment link, no guesswork.</p></div>
+<div><b>04</b><h3>Done</h3><p>Confirmed straight to our Ogba kitchen.</p></div></div>
 <div class="svc"><span>Wedding catering</span><span>Corporate catering</span><span>Buffet</span><span>Birthday parties</span><span>Outdoor catering</span><span>Canteen management</span></div></section>
-<section class="vis" id="visit"><div><h2>Good food.<br><span>Beautiful moments.</span></h2></div><div><p>5/7 Abisogun Leigh Street, Ogba-Ikeja, Lagos</p><p>info@ultrataste.com.ng</p></div><img src="img/24c0d7ef.jpg" alt="The Ultra Taste team"></section></div>
+<section class="ct" id="visit"><div><h2>Good food.<br><span>Beautiful moments.</span></h2></div><div><p>5/7 Abisogun Leigh Street, Ogba-Ikeja, Lagos</p><p>info@ultrataste.com.ng</p></div></section></div>
 <footer><div class="w"><span>Concept by Ofonime Usuyak for Ultra Taste Catering Services. Not the official website.</span><span>Photos and details from ultrataste.com.ng</span></div></footer>
+<script>
+(function(){
+var st={soup:"Ogbono soup",size:"2 litres",day:"Saturday",qty:1};
+function sync(){document.getElementById("qty").textContent=st.qty;document.getElementById("outSoup").textContent=st.soup;document.getElementById("outSize").textContent=st.size;document.getElementById("outDay").textContent=st.day;document.getElementById("ordMsg").textContent="Tap any soup, size or day to preview your pot order. Samples only.";}
+document.getElementById("soupGrid").addEventListener("click",function(e){var b=e.target.closest(".sp");if(!b)return;document.querySelectorAll("#soupGrid .sp").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");st.soup=b.dataset.s;sync();});
+document.getElementById("sizeRow").addEventListener("click",function(e){var b=e.target.closest(".opt");if(!b)return;document.querySelectorAll("#sizeRow .opt").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");st.size=b.dataset.sz;sync();});
+document.getElementById("dayRow").addEventListener("click",function(e){var b=e.target.closest(".opt");if(!b)return;document.querySelectorAll("#dayRow .opt").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");st.day=b.dataset.d;sync();});
+document.getElementById("minus").addEventListener("click",function(){st.qty=Math.max(1,st.qty-1);sync();});
+document.getElementById("plus").addEventListener("click",function(){st.qty=Math.min(10,st.qty+1);sync();});
+document.getElementById("ordBtn").addEventListener("click",function(){document.getElementById("ordMsg").textContent="Sample only: "+st.qty+" × "+st.size+" "+st.soup+" for "+st.day+". No order was placed.";});
+sync();
+})();
+</script>
 </body></html>

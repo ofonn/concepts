@@ -1,6 +1,6 @@
 # Redesign Plan: Graded Audit Response
 
-Branch: `redesign/muse-wonder-batch-1` (from `main` @ 0de7950). Batch 1 delivers 5 ground-up redesigns. Everything else is mapped below for the next batches.
+Branch: `redesign/batch-2-from-muse` (from `origin/redesign/muse-wonder-batch-1` @ `d9137b4`). Batch 1 delivered 5 ground-up redesigns; Batch 2 delivers the next 6 priority total-redesigns below. Everything else is mapped for Batch 3+.
 
 ## What "good" means here (from the loved references)
 
@@ -25,16 +25,21 @@ Anti-patterns killed in Batch 1: repeated eyebrow + headline + 3-card grids, ide
 
 Each redesign uses only photos already in its own `img/` folder, keeps the real facts (addresses, hours, products, figures) from the old page, and adds working vanilla-JS for its widget (no dead mock buttons). No two share a layout skeleton.
 
-## Next: Total redesigns (Batch 2 candidates)
+## Batch 2: Done in this branch (`redesign/batch-2-from-muse`)
+
+| Site | New direction | Proposed widget | Type / colour voice |
+|---|---|---|---|
+| `primus-pharmacy-refills` | Warm clinic refill counter (drops old medicinal pattern). Ajao Estate pills, numbered care services, counter + shelf photography. | Monthly refill counter: toggle medicines, switch Counter pickup vs Lagos delivery, pick refill day, confirm as sample. | Plus Jakarta Sans 800 + DM Sans; clinic green, mint, apricot. |
+| `may-baker-verify` | Industrial pack-verification desk (drops old medicinal template & `style.css`). Dark slate/crimson hero, 5-pack filterable shelf, Ikeja heritage. | Working batch-code verifier: type or click sample codes (`MB-PARA-2026`, `MB-AMLO-084`, `MB-LOXA-EXP`, `MB-991-FAKE`) for live GENUINE / CHECK EXPIRY / FLAGGED stamp. | Space Grotesk 700 + IBM Plex Mono; slate ink, crimson, steel. |
+| `greenstone-parent-notices` | Editorial school noticeboard (tiny-toes warmth + `template book` hard borders & offset shadows). Term week strip, campus photo mosaic. | Noticeboard with class filters (All / Creche / Nursery / Primary) and working Acknowledge read-receipt buttons updating a live progress bar. | Instrument Serif + Plus Jakarta Sans; cream paper, forest green, marigold. |
+| `ultra-taste-soup-orders` | Closest to `template eat`: giant centered display type, 3-photo appetite hero with tilted stickers, Ogba-Ikeja catering menu. | Weekly soup pot planner: pick soup (6 options), litre size (1L/2L/4L), delivery day, and pot-count stepper updating a live order card. | Gabarito 800; white, deep plum, stew red, warm gold. |
+| `zichis-investor-centre` | Institutional investor ledger (drops old agro template & `style.css`). Dark slate hero with CSS 2024-2030 hectare bar chart, 4-column mono ledger. | Filterable filings table (All / Results / AGM / Governance) with sample PDF preview + working email filing-alert signup. | Archivo 900 + IBM Plex Mono; slate, emerald teal, cool mist. |
+| `baytuzzeenah-shop` | Modest-living market shopfront (drops wallpaper pattern & arches). Sunlit split hero, 3 Lagos outlet directory (Ikeja, TBS, Lekki). | Department-filterable shop shelf with working Add/Remove bag buttons, Delivery vs outlet pickup toggle, and Paystack sample checkout. | Fraunces 600 + Plus Jakarta Sans; alabaster, deep teal, warm rust. |
+
+## Next: Remaining template-fatigue rebuilds (Batch 2b / Batch 3 candidates)
 
 | Site | Problem | Recommended direction |
 |---|---|---|
-| `primus-pharmacy-refills` | Same stale medicinal pattern as old Neimeth. | Prescription refill counter: upload script, refill timeline, pickup/ delivery choice. Warm clinic green, humanist sans, big numerals. Borrow tiny-toes warmth, adult tone. |
-| `may-baker-verify` | Same bad medicinal pattern. | Product verification desk: enter batch code, big pass/fail stamp result, factory story below. Industrial label aesthetic, mono batch codes (echo Multitrex ticket craft, different colours). |
-| `greenstone-parent-notices` | Needs fix + redesign. | School notice board: pinned notices, term calendar strip, acknowledge-receipt widget. Sibling of tiny-toes family but editorial (template book hard shadows, school colours). |
-| `ultra-taste-soup-orders` | Total redesign. | Closest to template eat: weekly soup pot planner, pot-size stepper, delivery day picker. Keep eat's appetite appeal, differentiate with dark broth tones + handwritten-style accents sparingly. |
-| `zichis-investor-centre` | Hated, total redesign. | Investor ledger: results table, dividend timeline, AGM/documents list, share-price sample chart (CSS bars). Okomu ledger voice (Archivo + mono) in slate/ink, no agro imagery. |
-| `baytuzzeenah-shop` | Total redesign. | Market shopfront: product shelves with price tags, bundle builder, WhatsApp order summary. Geovita market-board energy, distinct palette (teal + rust). |
 | `crown-flour-mill` | Template fatigue (agro mill clone). | Mill dispatch board: flour grades as spec rows, truck-slot booking widget for distributors. |
 | `doren-booking` | Template fatigue (clinic clone). | Appointment diary: doctor-day grid, reason-for-visit chips (borrow Turning Heads booking interaction, clinical palette). Separate from `doren-clinic`. |
 | `beloxxi-biscuits` | Template fatigue. | Biscuit pack wall: flavour shelf, carton-order widget for retailers, factory story. Bold pack colours, Archivo Black. |
