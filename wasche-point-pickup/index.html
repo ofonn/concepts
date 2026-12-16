@@ -1,49 +1,106 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Wasche Point · Book a pickup (concept)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<title>Wasche Point · Laundry pickup &amp; tracking (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
 <style>
-:root{--sk:#e4f1ff;--sk2:#c9e2ff;--nv:#0b1d3a;--bl:#2f6bff;--lf:#2fae5b;--mu:#5b6b82;--wh:#fff}
+:root{--sk:#e8f2ff;--sk2:#cfe2ff;--nv:#0b1d3a;--bl:#2563eb;--lf:#16a34a;--mu:#52637a;--wh:#fff;--ln:#d6e3f5}
 *{box-sizing:border-box;margin:0;padding:0}body{background:var(--sk);color:var(--nv);font-family:Figtree,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden}
-a{color:inherit;text-decoration:none}h1,h2,h3,.ub{font-family:Unbounded,sans-serif;letter-spacing:-.03em;line-height:1}
+a{color:inherit;text-decoration:none}h1,h2,h3,.ub{font-family:Unbounded,sans-serif;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
 .w{width:min(1240px,92vw);margin:0 auto}
 .rib{background:var(--nv);color:#dbe8ff;font-size:12px;text-align:center;padding:7px 12px}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}.lg{font-family:Unbounded;font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px}.lg i{width:30px;height:30px;border-radius:50%;border:6px solid var(--bl);display:block;position:relative}.lg i:after{content:"";position:absolute;right:-10px;top:-8px;width:12px;height:18px;background:var(--lf);border-radius:0 100% 0 100%}
-header nav{display:flex;gap:28px;font-weight:500}.bt{background:var(--nv);color:#fff;border-radius:99px;padding:13px 24px;font-weight:700;white-space:nowrap}.bt.b{background:var(--bl)}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:40px 0 20px;position:relative}
-.hero h1{font-size:clamp(54px,7.6vw,118px);font-weight:800}.hero h1 span{color:var(--bl)}.hero p{font-size:19px;color:var(--mu);max-width:470px;margin:26px 0 30px}
-.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff 0,rgba(255,255,255,.4) 35%,rgba(201,226,255,.2) 70%);border:1px solid rgba(255,255,255,.9);pointer-events:none}
-.sch{background:#fff;border-radius:28px;padding:26px;box-shadow:0 30px 60px -30px rgba(11,29,58,.35);position:relative;z-index:1}.sch h3{font-size:22px;margin-bottom:16px}
-.ad{background:var(--sk);border-radius:16px;padding:12px 14px;font-size:14px;margin-bottom:10px}.ad small{display:block;color:var(--mu);font-size:12px}
-.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.sv span{border:2px solid var(--sk2);border-radius:14px;padding:10px;text-align:center;font-size:13px;font-weight:700}.sv .on{border-color:var(--bl);background:#eef4ff;color:var(--bl)}
-.sl{display:flex;gap:8px;flex-wrap:wrap}.sl span{background:var(--sk);border-radius:99px;padding:8px 14px;font-size:13px}.sl .on{background:var(--nv);color:#fff}
-.go{display:block;text-align:center;margin-top:16px;background:var(--bl);color:#fff;border-radius:99px;padding:14px;font-weight:700}
-.sec{padding:100px 0 0}.hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}.hd h2{font-size:clamp(38px,5vw,72px);font-weight:800}.hd h2 span{color:var(--bl)}.hd p{max-width:360px;color:var(--mu)}
-.lab{display:inline-block;background:#fff;border-radius:99px;padding:6px 14px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bl);margin-bottom:16px}
-.trk{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}.map{background:var(--nv);border-radius:28px;min-height:420px;position:relative;overflow:hidden}
-.map svg{position:absolute;inset:0;width:100%;height:100%}.pin{position:absolute;background:#fff;border-radius:14px;padding:8px 12px;font-size:13px;font-weight:700}.pin small{display:block;font-weight:400;color:var(--mu);font-size:11px}
-.van{position:absolute;left:52%;top:44%;width:46px;height:46px;border-radius:50%;background:var(--lf);border:5px solid #fff;box-shadow:0 0 0 10px rgba(47,174,91,.3)}
-.st{background:#fff;border-radius:28px;padding:28px}.st h3{font-size:20px}.st .id{color:var(--mu);font-size:13px;margin:4px 0 20px}
-.st ol{list-style:none;display:grid;gap:0}.st li{display:flex;gap:14px;padding-bottom:20px;position:relative;font-weight:500}.st li:before{content:"";width:18px;height:18px;border-radius:50%;background:var(--sk2);flex:none;margin-top:3px;position:relative;z-index:1}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}.lg{font-family:Unbounded,sans-serif;font-weight:800;font-size:21px;display:flex;align-items:center;gap:10px}.lg svg{width:34px;height:34px;flex:none}
+header nav{display:flex;gap:28px;font-weight:600;font-size:15px}.bt{display:inline-block;background:var(--nv);color:#fff;border-radius:99px;padding:13px 24px;font-weight:700;white-space:nowrap;border:0;cursor:pointer;font-family:Figtree,sans-serif;font-size:15px}.bt.b{background:var(--bl)}
+.hero{display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:center;padding:34px 0 16px}
+.hero h1{font-size:clamp(46px,6.8vw,100px);font-weight:800}.hero h1 span{color:var(--bl)}.hero p{font-size:18px;color:var(--mu);max-width:460px;margin:22px 0 28px}
+.sch{background:#fff;border:1.5px solid var(--ln);border-radius:28px;padding:28px;box-shadow:0 26px 54px -28px rgba(11,29,58,.28)}.sch h3{font-size:20px;margin-bottom:14px}
+.ad{background:var(--sk);border-radius:14px;padding:12px 14px;font-size:14.5px;margin-bottom:12px}.ad small{display:block;color:var(--mu);font-size:12px}
+.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.svbtn{border:2px solid var(--sk2);border-radius:12px;padding:10px 6px;text-align:center;font-size:13.5px;font-weight:700;background:#fff;cursor:pointer;font-family:Figtree,sans-serif;color:var(--nv)}
+.svbtn[aria-pressed="true"]{border-color:var(--bl);background:#eef4ff;color:var(--bl)}
+.sl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.slbtn{background:var(--sk);border-radius:99px;padding:8px 14px;font-size:13.5px;font-weight:600;border:0;cursor:pointer;font-family:Figtree,sans-serif;color:var(--nv)}
+.slbtn[aria-pressed="true"]{background:var(--nv);color:#fff}
+.go{width:100%;background:var(--bl);color:#fff;border-radius:99px;padding:14px;font-weight:700;font-size:15px;border:0;cursor:pointer;font-family:Figtree,sans-serif}
+.smsg{font-size:13px;color:var(--mu);margin-top:10px}
+.sec{padding:92px 0 0}.hd{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:30px;flex-wrap:wrap}.hd h2{font-size:clamp(34px,4.6vw,64px);font-weight:800}.hd h2 span{color:var(--bl)}.hd p{max-width:360px;color:var(--mu)}
+.lab{display:inline-block;background:#fff;border-radius:99px;padding:6px 14px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bl);margin-bottom:14px}
+.care{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cc{background:#fff;border-radius:24px;padding:24px;border:1px solid var(--ln);display:flex;flex-direction:column;gap:10px}
+.cc .ic{width:54px;height:54px;border-radius:16px;background:var(--sk);display:grid;place-items:center}
+.cc .ic svg{width:28px;height:28px;stroke:var(--bl);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cc b{font-family:Unbounded,sans-serif;font-size:16px}.cc p{font-size:14.5px;color:var(--mu)}
+.trk{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+.map{background:var(--nv);border-radius:28px;padding:26px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:390px}
+.mhead{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;color:#a7bee2}
+.mhead b{color:#fff;font-family:Unbounded,sans-serif;font-size:15px}
+.route-svg{width:100%;height:230px;border-radius:18px;background:#10294e}
+.mfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:#cfe0fa}
+.st{background:#fff;border-radius:28px;padding:28px;border:1.5px solid var(--ln);display:flex;flex-direction:column;justify-content:space-between}
+.st h3{font-size:19px}.st .id{color:var(--mu);font-size:13.5px;margin:4px 0 18px}
+.st ol{list-style:none;display:grid;gap:0}.st li{display:flex;gap:14px;padding-bottom:18px;position:relative;font-weight:600;font-size:15px}.st li:before{content:"";width:18px;height:18px;border-radius:50%;background:var(--sk2);flex:none;margin-top:3px;position:relative;z-index:1}
 .st li:after{content:"";position:absolute;left:8px;top:20px;bottom:0;width:2px;background:var(--sk2)}.st li:last-child:after{display:none}.st li.d:before{background:var(--lf)}.st li.n:before{background:var(--bl);box-shadow:0 0 0 5px #dbe6ff}.st li small{display:block;color:var(--mu);font-weight:400;font-size:13px}
 .nt{font-size:13px;color:var(--mu);margin-top:14px}
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.how div{background:#fff;border-radius:28px;padding:30px}.how b{font-family:Unbounded;font-size:56px;color:var(--sk2);display:block;line-height:1}.how h3{font-size:22px;margin:12px 0 6px}.how p{color:var(--mu);font-size:15px}
-.locs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.loc{background:var(--nv);color:#fff;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:6px;min-height:200px}.loc b{font-family:Unbounded;font-size:20px}.loc p{color:#b5c4dd;font-size:14px;flex:1}.loc span{color:var(--sk2);font-weight:700}
-.ct{margin:100px 0 0;text-align:center;padding:0 0 70px}.ct h2{font-size:clamp(44px,7vw,110px);font-weight:800}.ct h2 span{color:var(--bl)}.ct p{color:var(--mu);margin-top:16px}
+.locs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.loc{background:var(--nv);color:#fff;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:8px}.loc b{font-family:Unbounded,sans-serif;font-size:17px}.loc p{color:#b5c4dd;font-size:14px;flex:1}.loc a{color:#93c5fd;font-weight:700}
+.ct{margin:92px 0 0;text-align:center;padding:0 0 64px}.ct h2{font-size:clamp(40px,6.4vw,96px);font-weight:800}.ct h2 span{color:var(--bl)}.ct p{color:var(--mu);margin-top:14px;font-size:16px}
 footer{border-top:1px solid var(--sk2);padding:24px 0;font-size:13px;color:var(--mu)}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:900px){header .bt{padding:10px 16px;font-size:14px}.lg{font-size:18px}header nav{display:none}.hero{grid-template-columns:1fr;padding-top:20px}.hero p{font-size:17px}.hd{flex-direction:column;align-items:start;gap:10px}.trk,.how{grid-template-columns:1fr}.map{min-height:320px}.locs{grid-template-columns:1fr 1fr;gap:10px}.loc{padding:18px;min-height:0}.loc b{font-size:16px}.sec{padding-top:70px}.ct{margin-top:70px}}
+@media(max-width:900px){header nav{display:none}.hero,.trk{grid-template-columns:1fr}.care,.locs{grid-template-columns:1fr 1fr}.sec{padding-top:68px}.ct{margin-top:68px}}
 </style></head><body>
 <div class="rib"><b>Concept by Ofonime Usuyak</b>, not the official Wasche Point website. Locations and phone numbers are from waschepoint.com.</div>
-<div class="w" style="position:relative"><header><span class="lg"><i></i>Wasche Point</span><nav><a href="#track">Track</a><a href="#how">How it works</a><a href="#locations">Locations</a></nav><a class="bt" href="#book">Book a pickup</a></header>
-<span class="bub" style="width:140px;height:140px;left:44%;top:120px"></span><span class="bub" style="width:60px;height:60px;left:52%;top:330px"></span><span class="bub" style="width:90px;height:90px;right:2%;top:90px"></span>
-<section class="hero" id="book"><div><h1>Laundry,<br><span>picked up.</span></h1><p>Book a pickup from your phone, follow your clothes from van to wash to your door, and pay when they are back.</p><a class="bt b" href="#book">Book a pickup</a></div>
-<div class="sch"><h3>Schedule a pickup</h3><div class="ad"><small>Pickup address · sample</small>Admiralty Way, Lekki Phase 1</div><div class="sv"><span class="on">Laundry</span><span>Dry cleaning</span><span>Both</span></div><div class="sl"><span>Today 4pm</span><span class="on">Tomorrow 9am</span><span>Tomorrow 1pm</span></div><a class="go" href="#track">Confirm pickup</a><p class="nt">Sample address and times.</p></div></section>
-<section class="sec" id="track"><div class="hd"><div><span class="lab">Proposed next step</span><h2>Know where your<br><span>clothes are.</span></h2></div><p>Customers get live status updates on WhatsApp, from pickup to delivery.</p></div>
-<div class="trk"><div class="map"><svg viewBox="0 0 600 420" preserveAspectRatio="none"><g stroke="#1d3561" stroke-width="2" fill="none"><path d="M0 80 H600 M0 200 H600 M0 330 H600 M120 0 V420 M300 0 V420 M470 0 V420"/></g><path d="M90 340 C 200 330, 220 240, 320 210 S 470 120, 520 70" stroke="#2f6bff" stroke-width="5" fill="none" stroke-dasharray="10 10" stroke-linecap="round"/></svg>
-<div class="pin" style="left:6%;bottom:12%"><small>Pickup</small>Your home</div><div class="van"></div><div class="pin" style="right:5%;top:8%"><small>Wasche Point</small>Lekki Phase 1</div></div>
-<div class="st"><h3>Order #WP-2041 · sample</h3><p class="id">3 bags · Laundry</p><ol><li class="d">Picked up<small>Tue, 9:12am</small></li><li class="d">Washed and dried<small>Tue, 2:40pm</small></li><li class="n">Folding and packing<small>In progress</small></li><li>Out for delivery</li><li>Delivered</li></ol></div></div>
+<div class="w"><header><span class="lg"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#2563eb"/><circle cx="18" cy="19" r="9" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 19c2-3 4-3 6 0s4 3 6 0" fill="none" stroke="#86efac" stroke-width="2.5" stroke-linecap="round"/><circle cx="25" cy="9" r="2" fill="#86efac"/></svg>Wasche Point</span><nav><a href="#care">Services</a><a href="#track">Track order</a><a href="#locations">4 locations</a></nav><a class="bt" href="#book">Book pickup</a></header>
+<section class="hero" id="book"><div><h1>Laundry,<br><span>picked up.</span></h1><p>Book a doorstep pickup across Lekki, Ikate, Osapa and VI. Follow your clothes from van to wash to your door, and pay when they return.</p><a class="bt b" href="#track">See live tracking</a></div>
+<div class="sch"><h3>Schedule a pickup</h3><div class="ad"><small>Pickup address · sample</small>Admiralty Way, Lekki Phase 1</div>
+<div class="sv" id="svRow">
+<button type="button" class="svbtn" data-v="Laundry" aria-pressed="true">Laundry</button>
+<button type="button" class="svbtn" data-v="Dry cleaning" aria-pressed="false">Dry cleaning</button>
+<button type="button" class="svbtn" data-v="Both" aria-pressed="false">Both</button></div>
+<div class="sl" id="slRow">
+<button type="button" class="slbtn" data-t="Today 4pm" aria-pressed="false">Today 4pm</button>
+<button type="button" class="slbtn" data-t="Tomorrow 9am" aria-pressed="true">Tomorrow 9am</button>
+<button type="button" class="slbtn" data-t="Tomorrow 1pm" aria-pressed="false">Tomorrow 1pm</button></div>
+<button type="button" class="go" id="pkBtn">Confirm pickup (sample)</button>
+<p class="smsg" id="pkMsg" role="status">Sample address and times. No van is dispatched.</p></div></section>
+<section class="sec" id="care"><div class="hd"><div><span class="lab">Garment care</span><h2>Cleaned properly, <span>every load.</span></h2></div><p>Four everyday services across our Lekki, Osapa, Ikate and Victoria Island hubs.</p></div>
+<div class="care">
+<div class="cc"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="2" width="18" height="20" rx="3"/><circle cx="12" cy="13" r="5"/><path d="M7 6h2m6 0h2"/></svg></div><b>Wash &amp; fold</b><p>Everyday clothes washed, dried and neatly folded by the bag.</p></div>
+<div class="cc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3a2 2 0 0 1 2 2c0 1.5-2 2-2 3.5V10l8 5a2 2 0 0 1-1 3.7H5a2 2 0 0 1-1-3.7l8-5"/></svg></div><b>Dry cleaning</b><p>Suits, native wear and delicate fabrics pressed on hangers.</p></div>
+<div class="cc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 16h15a3 3 0 0 0 0-6H9l-4 6Z"/><path d="M9 10V7h7"/></svg></div><b>Steam press</b><p>Crisp collars and crease-free shirts ready for Monday morning.</p></div>
+<div class="cc"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M3 11h18M8 6v12"/></svg></div><b>Duvets &amp; linen</b><p>Deep-washed bedding, curtains and household throws.</p></div></div></section>
+<section class="sec" id="track"><div class="hd"><div><span class="lab">Proposed next step</span><h2>Know where your <span>clothes are.</span></h2></div><p>Automatic WhatsApp updates at every stage. Tap advance below to watch a sample order move.</p></div>
+<div class="trk"><div class="map"><div class="mhead"><b>Order #WP-2041</b><span id="stageLabel">Stage 3 of 5 · Folding</span></div>
+<svg class="route-svg" viewBox="0 0 560 220" role="img" aria-label="Illustrated pickup and delivery route">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#16a34a"/><stop offset="100%" stop-color="#3b82f6"/></linearGradient></defs>
+<g stroke="#1b3a69" stroke-width="1.5" fill="none"><path d="M0 55 H560 M0 110 H560 M0 165 H560 M112 0 V220 M224 0 V220 M336 0 V220 M448 0 V220"/></g>
+<path d="M60 170 C 160 170, 190 95, 290 95 S 410 50, 495 50" stroke="#234980" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M60 170 C 160 170, 190 95, 290 95 S 410 50, 495 50" stroke="url(#g)" stroke-width="5" fill="none" stroke-dasharray="10 8" stroke-linecap="round"/>
+<circle cx="60" cy="170" r="10" fill="#16a34a" stroke="#fff" stroke-width="3"/><text x="42" y="200" fill="#cfe0fa" font-size="12" font-family="Figtree">Your home</text>
+<circle id="vanDot" cx="290" cy="95" r="12" fill="#2563eb" stroke="#fff" stroke-width="3.5"/>
+<circle cx="495" cy="50" r="10" fill="#fff" stroke="#2563eb" stroke-width="3"/><text x="430" y="30" fill="#cfe0fa" font-size="12" font-family="Figtree">Lekki Phase 1</text></svg>
+<div class="mfoot"><span>3 bags · Laundry · WhatsApp alerts on</span><button type="button" class="bt b" id="advBtn" style="padding:10px 18px;font-size:13.5px">Advance sample step →</button></div></div>
+<div class="st"><div><h3>Live order timeline</h3><p class="id">Order #WP-2041 · sample view</p>
+<ol id="stepList">
+<li class="d">Picked up<small>Tue, 9:12am · Lekki Phase 1</small></li>
+<li class="d">Washed and dried<small>Tue, 2:40pm</small></li>
+<li class="n">Folding and packing<small>In progress</small></li>
+<li>Out for delivery<small>Scheduled</small></li>
+<li>Delivered<small>Pay on return</small></li></ol></div></div></div>
 <p class="nt">Illustration of a feature we can build. Not live today. Order, times and route are samples.</p></section>
-<section class="sec" id="how"><div class="how"><div><b>01</b><h3>Book</h3><p>Pick a service and a pickup slot in under a minute.</p></div><div><b>02</b><h3>Track</h3><p>Status updates on WhatsApp at every step.</p></div><div><b>03</b><h3>Pay &amp; relax</h3><p>Pay by card or transfer when your clothes are back.</p></div></div></section>
-<section class="sec" id="locations"><div class="hd"><h2>Four drop-off<br><span>points.</span></h2><p>Open 8am to 6pm.</p></div><div class="locs"><div class="loc"><b>Lekki Phase 1</b><p>Plot 12, Emma Abimbola Street, off Fola Osibo Road</p><span>0818 888 2013</span></div><div class="loc"><b>Osapa London</b><p>Zeekas Mall, Castle Rock Road</p><span>0817 111 1176</span></div><div class="loc"><b>Ikate</b><p>The Bloc Mall, 70 Kusenla Road</p><span>0809 432 9000</span></div><div class="loc"><b>Victoria Island</b><p>146 Ligali Ayorinde Street</p><span>0817 946 2980</span></div></div></section>
+<section class="sec" id="locations"><div class="hd"><h2>Four drop-off <span>points.</span></h2><p>Open 8am to 6pm across Lekki, Osapa, Ikate and Victoria Island.</p></div>
+<div class="locs">
+<div class="loc"><b>Lekki Phase 1</b><p>Plot 12, Emma Abimbola Street, off Fola Osibo Road</p><a href="tel:08188882013">0818 888 2013</a></div>
+<div class="loc"><b>Osapa London</b><p>Zeekas Mall, Castle Rock Road</p><a href="tel:08171111176">0817 111 1176</a></div>
+<div class="loc"><b>Ikate</b><p>The Bloc Mall, 70 Kusenla Road</p><a href="tel:08094329000">0809 432 9000</a></div>
+<div class="loc"><b>Victoria Island</b><p>146 Ligali Ayorinde Street</p><a href="tel:08179462980">0817 946 2980</a></div></div></section>
 <section class="ct"><h2>Fresh clothes,<br><span>zero trips.</span></h2><p>experience@waschepoint.com · 0703 223 4212</p></section></div>
 <footer><div class="w"><span>Concept by Ofonime Usuyak for Wasche Point Laundromat. Not the official website.</span><span>Details from waschepoint.com</span></div></footer>
+<script>
+(function(){
+var sv="Laundry",sl="Tomorrow 9am",step=2;
+var coords=[[115,155],[210,115],[290,95],[395,62],[495,50]];
+var names=["Picked up","Washed & dried","Folding","Out for delivery","Delivered"];
+document.getElementById("svRow").addEventListener("click",function(e){var b=e.target.closest(".svbtn");if(!b)return;document.querySelectorAll(".svbtn").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");sv=b.dataset.v;});
+document.getElementById("slRow").addEventListener("click",function(e){var b=e.target.closest(".slbtn");if(!b)return;document.querySelectorAll(".slbtn").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");sl=b.dataset.t;});
+document.getElementById("pkBtn").addEventListener("click",function(){document.getElementById("pkMsg").textContent="Sample only: "+sv+" pickup reserved for "+sl+". Nothing was booked.";});
+document.getElementById("advBtn").addEventListener("click",function(){step=(step+1)%5;var lis=document.querySelectorAll("#stepList li");lis.forEach(function(li,i){li.className=i<step?"d":(i===step?"n":"");});var dot=document.getElementById("vanDot");dot.setAttribute("cx",coords[step][0]);dot.setAttribute("cy",coords[step][1]);document.getElementById("stageLabel").textContent="Stage "+(step+1)+" of 5 · "+names[step];});
+})();
+</script>
 </body></html>
