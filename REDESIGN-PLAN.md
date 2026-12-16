@@ -116,3 +116,14 @@ All 20 remaining sites below. Protected templates and Batch 1 + 2 rebuilds untou
 - Branch `redesign/muse-remaining-sites` created from `origin/redesign/batch-2-from-muse` (`299c345`); `git diff` confirms zero changes to protected templates (`eatright-office-lunch`, `patabah-booklist-pickup`, `tiny-toes-admissions`, `st-ives-patient-portal`, `prime-rose-admissions`, `gym-starllion-referrals`, `ecofitness-membership`) and all 11 Batch 1 + 2 rebuilds.
 - Every local image `src` in the 20 pages checked against its folder (JS-built image URLs checked separately): no missing files. `wasche-point-pickup` intentionally uses drawn CSS visuals (no `img/` on file).
 - All 20 inline `<script>` blocks pass `node --check`; all in-page `href="#…"` anchors resolve to existing IDs; sample data labelled on every widget.
+
+## Continuation audit (this pass)
+
+Independently re-verified after Batch 3 landed (not taken on trust):
+
+- All 31 redesigned pages (Batch 1 + 2 + 3) re-checked: zero missing local images, zero broken `#` anchors, every inline `<script>` passes `node --check`, every page carries a labelled proposed widget. `git diff 0de7950..HEAD` still shows zero changes to the 7 protected/loved pages.
+- Headless Chrome spot checks: `may-baker-verify` verifier returns GENUINE for sample code `MB-PARA-2026` (FLAGGED/EXPIRY codes also wired); `crown-flour-mill` dispatch chips/stepper and `fresh-city-preorder` add-to-box controls render and respond. Screenshots of May & Baker and Crown heroes inspected: distinct, no template clone.
+
+### Legacy short-name folders: audited, kept (do not delete)
+
+The short folders (`crownflour`, `grandcereals`, `lifeflour`, `livestockfeeds`, `ifgreen`, `neimeth`, `maybaker`, `okomu`, `multitrex`, `geovita`, `zichis`, `beloxxi`, plus `emzor`, `fidson`, `juhel`) are NOT duplicates of the hyphenated redesigns. They are a separate concept series: "distributor & depot payments checker" pages for listed companies, sharing one template with each other. The hyphenated folders are the canonical graded redesigns. Recommendation: leave the payments-checker series live (deleting would remove 15 distinct live concepts); if the user wants, give that series its own future batch to break its internal template fatigue. No files were deleted in this pass.
