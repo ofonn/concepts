@@ -87,3 +87,17 @@ Branched from `origin/redesign/batch-2-from-muse` (`299c345`). Completed all 20 
   - `olivet-heights-international-school`: Replaced generic Tailwind CDN page with a single-file emerald/ivory/gold school admissions concept (`Fraunces` + `Plus Jakarta Sans`), `3:2` campus photography, interactive Day/Boarding visit planner, and GRA Phase 1 Port Harcourt map.
   - `greenpath-parent-portal`: Preserved loved `Gloock` + `DM Sans` cream/forest-green/gold bento hero & layout; gently refined image `object-position` and wired interactive First/Second term switching, PDF preview, and fee-checkout status messages.
 - **Legacy duplicate cleanup:** Removed 12 short-name legacy Evergreen dashboard duplicate folders (`beloxxi`, `crownflour`, `geovita`, `grandcereals`, `ifgreen`, `lifeflour`, `livestockfeeds`, `maybaker`, `multitrex`, `neimeth`, `okomu`, `zichis`) in favor of their canonical redesigned folders.
+
+## Batch 4: Complete remaining repo audit (`redesign/remaining-audit-batch-4`)
+
+Branched from `origin/main` (`59a0003`) after PR #1 merged. Touched all 40 remaining untouched folders so 100% of sites in `ofonn/concepts` meet the visual craft and interactivity bar:
+
+- **Custom site upgraded:** `autospa-abuja-service-booking` — fixed gallery `4:3` and before/after/tow aspect ratios and wired interactive booking service/day/slot selection and 5-stage Job Card stepper.
+- **4 superseded Evergreen duplicates removed:** `doren-clinic`, `ecofitness-gym`, `stives-clinic`, `tranquility-hotel` (superseded by `doren-booking`, `ecofitness-membership`, `st-ives-patient-portal`, and `tranquility-uyo-booking`).
+- **35 Evergreen reconciliation concepts rebuilt (zero Tailwind CDN):** Replaced the generic grey sidebar clone with 7 industry-matched single-file design systems (`clinical`, `harvest`, `industrial`, `hospitality`, `studio_dark`, `market`, `waybill`), brand-tuned palettes, and working vanilla-JS interactive controls (status filters, clickable bar/row audit trail inspector, and interactive exception resolve/reopen triage):
+  - *Pharma & Healthcare (4):* `emzor`, `fidson`, `juhel`, `westcare-clinic`
+  - *Food, Beverage & Agro (8):* `fmn`, `indomie`, `chi`, `lacasera`, `promasidor`, `uacfoods`, `nascon`, `breedwell`
+  - *Manufacturing & Industrial (6):* `berger`, `buacement`, `cap`, `cutix`, `mouka`, `vitafoam`
+  - *Hotels & Hospitality (4):* `havilah-hotel`, `monty-hotel`, `remalex-hotel`, `vinpy-hotel`
+  - *Gyms & Fitness (6):* `bodyline-gym`, `ifitness-gym`, `jacsfitness-gym`, `silvershells-gym`, `skyfitness-gym`, `tawona-gym`
+  - *Restaurants, Supermarkets & Logistics (7):* `chefini-restaurant`, `kalina-restaurant`, `nengi-bio-super-market`, `nteps`, `eftd-logistics`, `redstar`, `z4s-logistics`
